@@ -3,6 +3,7 @@ import re
 import pandas as pd
 from sqlalchemy import MetaData, select, insert, func, literal_column
 from sqlalchemy.orm import sessionmaker
+from pgvector.sqlalchemy import Vector #this is here for loading purposes
 
 from chirpp.postprocess.utils import process_postal
 from chirpp.database.utils import check_excel
